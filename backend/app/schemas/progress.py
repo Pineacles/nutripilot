@@ -34,5 +34,6 @@ class ProgressResponse(BaseModel):
     bmr_kcal: float | None = None
     maintenance_from_profile: float | None = None
     safe_floor_kcal: float
+    hard_floor_kcal: float
     targets: ProgressTargets
     protein_per_kg: float | None = None

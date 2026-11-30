@@ -119,9 +119,16 @@ def bmr_mifflin_st_jeor(weight_kg: float, height_cm: float, age_years: int, sex:
     return None
 
 
+def hard_floor_kcal(sex: str | None) -> float:
+    """Lowest daily target ever: 1500 for men, 1200 for women or unknown (the usual low-calorie
+    diet range; below it needs medical supervision)."""
+    return 1500 if sex == "male" else 1200
+
+
 def safe_floor_kcal(bmr: float | None, sex: str | None) -> float:
-    """Lowest daily target the agent should suggest: BMR, but never under 1500 (men) or 1200 (women, unknown)."""
-    return max(bmr or 0, 1500 if sex == "male" else 1200)
+    """Lowest daily target the agent proposes on its own: BMR, but never under the hard floor.
+    A target the user picks between the hard floor and this one is the user's decision."""
+    return max(bmr or 0, hard_floor_kcal(sex))
 
 
 def _round(value: float | None, digits: int = 1) -> float | None:
@@ -185,6 +192,7 @@ async def get_progress(db: AsyncSession, user: User, days: int) -> ProgressRespo
         bmr_kcal=_round(bmr, 0),
         maintenance_from_profile=_round(bmr * factor, 0) if bmr is not None and factor else None,
         safe_floor_kcal=round(safe_floor_kcal(bmr, user.sex)),
+        hard_floor_kcal=round(hard_floor_kcal(user.sex)),
         targets=ProgressTargets(
             target_kcal=user.target_kcal, target_protein_g=user.target_protein_g, target_weight_kg=user.target_weight_kg
         ),

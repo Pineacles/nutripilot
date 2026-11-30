@@ -316,6 +316,7 @@ def test_bmr_and_floor():
     assert ps.safe_floor_kcal(1400, "female") == 1400
     assert ps.safe_floor_kcal(1400, "male") == 1500
     assert ps.safe_floor_kcal(1800, "male") == 1800
+    assert ps.hard_floor_kcal("male") == 1500 and ps.hard_floor_kcal(None) == 1200
 
 
 # ---------------------------------------------------------------- progress endpoint
@@ -328,7 +329,8 @@ async def test_progress_empty_and_validation(async_client, api_key_headers):
     assert data["safe_floor_kcal"] == 1200 and data["intake"]["days_logged"] == 0
     assert set(data) == {
         "days", "trend", "latest_trend_kg", "rate_kg_per_week", "rate_pct_per_week", "intake", "tdee_estimate_kcal",
-        "tdee_confidence", "bmr_kcal", "maintenance_from_profile", "safe_floor_kcal", "targets", "protein_per_kg",
+        "tdee_confidence", "bmr_kcal", "maintenance_from_profile", "safe_floor_kcal", "hard_floor_kcal", "targets",
+        "protein_per_kg",
     }
     assert set(data["targets"]) == {"target_kcal", "target_protein_g", "target_weight_kg"}
     for days in (6, 121):
@@ -359,6 +361,7 @@ async def test_progress_full(async_client, api_key_headers, test_user):
     assert data["bmr_kcal"] == pytest.approx(bmr, abs=1)
     assert data["maintenance_from_profile"] == pytest.approx(bmr * 1.55, abs=1)
     assert data["safe_floor_kcal"] == max(round(bmr), 1500)
+    assert data["hard_floor_kcal"] == 1500
     assert data["protein_per_kg"] == pytest.approx(150 / data["latest_trend_kg"], abs=0.01)
     assert data["targets"]["target_kcal"] == 2000
 

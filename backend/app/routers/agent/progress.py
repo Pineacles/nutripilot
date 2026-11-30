@@ -28,7 +28,10 @@ router = APIRouter()
         "- `bmr_kcal` (Mifflin-St Jeor from the latest trend, height, birth year and sex) and "
         "`maintenance_from_profile` (BMR times the activity factor): null when the profile "
         "(`GET /profile`) or a weigh-in is missing.\n"
-        "- `safe_floor_kcal`: never suggest a daily target below this (BMR, at least 1500 for men, 1200 otherwise).\n"
+        "- `safe_floor_kcal`: the lowest daily target to propose on your own (BMR, at least `hard_floor_kcal`).\n"
+        "- `hard_floor_kcal`: the lowest daily target ever (1500 for men, 1200 otherwise); never set or plan below it.\n"
+        "  A target the user chooses between the two is their decision: you may say once that it is faster than "
+        "you would pick, then set it when asked and help them reach it well (protein, fiber, filling food).\n"
         "- `targets` (kcal, protein g, weight kg) and `protein_per_kg` (protein target over the latest trend).\n\n"
         "**Units:** kg, kcal per day, grams. **Errors:** `422` if `days` is outside 7-120."
     ),

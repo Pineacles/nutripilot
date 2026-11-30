@@ -180,7 +180,7 @@ async def get_week_review(db: AsyncSession, user: User, end_date: date | None = 
     if trend_end is not None and user.height_cm and user.birth_year and user.sex:
         bmr = ps.bmr_mifflin_st_jeor(trend_end, user.height_cm, end.year - user.birth_year, user.sex)
     floor = ps.safe_floor_kcal(bmr, user.sex)
-    hard_floor = ps.safe_floor_kcal(None, user.sex)
+    hard_floor = ps.hard_floor_kcal(user.sex)
 
     days: list[ReviewDay] = []
     for i in range(WEEK_DAYS):
