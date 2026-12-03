@@ -30,7 +30,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 import uuid
-from datetime import date
+from datetime import date, timedelta
 from pathlib import Path
 
 PROTOCOL = "2025-06-18"
@@ -547,6 +547,45 @@ def tool_undo(a):
     return msg
 
 
+BODY_FIELDS = (("weight_kg", "weight", "kg"), ("body_fat_pct", "body fat", "%"), ("body_fat_kg", "fat mass", "kg"),
+               ("muscle_mass_pct", "muscle", "%"), ("muscle_mass_kg", "muscle mass", "kg"))
+
+
+def tool_body(a):
+    """Weigh-ins with body composition: a synced scale entry wins over a manual one of the same day."""
+    start, end = need_date(a.get("from")), need_date(a.get("to"))
+    if not start and not end:
+        start = (date.today() - timedelta(days=60)).isoformat()
+    query = {k: v for k, v in (("from", start), ("to", end)) if v}
+    days = {}
+    for r in call("GET", "/api/agent/log/weight", query=query):
+        day = days.setdefault(r["date"], {})
+        synced = r.get("source") != "manual"
+        for key, _, _ in BODY_FIELDS:
+            if r.get(key) is not None and (synced or key not in day):
+                day[key] = r[key]
+    if not days:
+        return "No weigh-ins in that period."
+
+    def line(d):
+        return d + ": " + ", ".join(f"{label} {num(days[d][k], 1)} {unit}" for k, label, unit in BODY_FIELDS if k in days[d])
+
+    order = sorted(days)
+    newest, oldest = order[-1], order[0]
+    out = ["Newest " + line(newest)]
+    for key, label, unit in BODY_FIELDS:
+        have = [d for d in order if key in days[d]]
+        if len(have) > 1:
+            lo, hi = min(have, key=lambda d: days[d][key]), max(have, key=lambda d: days[d][key])
+            out.append(f"{label}: {num(days[have[0]][key], 1)} {unit} on {have[0]} to {num(days[have[-1]][key], 1)} {unit} on "
+                       f"{have[-1]} (change {days[have[-1]][key] - days[have[0]][key]:+.1f}), lowest {num(days[lo][key], 1)} "
+                       f"on {lo}, highest {num(days[hi][key], 1)} on {hi}")
+    out.append(f"{len(order)} days with a weigh-in, {oldest} to {newest}. Single days jump with water; judge the direction.")
+    step = -(-len(order) // 30)
+    out += [line(d) for d in order[::-1][::step]]
+    return "\n".join(out)
+
+
 def tool_log_weight(a):
     kg = number(a.get("weight_kg"), "weight_kg", 25, 400)
     body = {"weight_kg": round(kg, 2), "date": need_date(a.get("date"))}
@@ -649,6 +688,19 @@ TOOLS = [
         "inputSchema": {"type": "object", "properties": {"days": {"type": "integer", "minimum": 7, "maximum": 120, "description": "Window, default 28."}}},
         "annotations": {"title": "Progress", "readOnlyHint": True, "openWorldHint": False},
         "fn": tool_progress,
+    },
+    {
+        "name": "body",
+        "description": "The user's weigh-ins with body composition (weight, body fat % and kg, muscle % and kg) for any period, "
+                       "back to their first entry: the newest, the change, the lowest and highest, and the single days. "
+                       "Read-only. Use it for any question about their weight on a date, body fat or muscle, instead of "
+                       "asking them. Leave the dates out for the last 60 days.",
+        "inputSchema": {"type": "object", "properties": {
+            "from": {"type": "string", "description": "YYYY-MM-DD, first day."},
+            "to": {"type": "string", "description": "YYYY-MM-DD, last day."},
+        }},
+        "annotations": {"title": "Weight and body composition", "readOnlyHint": True, "openWorldHint": False},
+        "fn": tool_body,
     },
     {
         "name": "review",

@@ -180,6 +180,22 @@ class Plan(unittest.TestCase):
     def setUp(self):
         os.environ.pop("NUTRIPILOT_WRITE_GATE", None)
 
+    def test_body_prefers_the_scale_and_says_what_changed(self):
+        rows = [
+            {"date": "2026-05-01", "source": "withings", "weight_kg": 80.0, "body_fat_pct": 14.2},
+            {"date": "2026-12-03", "source": "withings", "weight_kg": 84.6, "body_fat_pct": 22.0, "muscle_mass_kg": 62.7},
+            {"date": "2026-12-03", "source": "manual", "weight_kg": 84.9, "muscle_mass_pct": 47.0},
+        ]
+        with mock.patch.object(m, "call", return_value=rows) as call:
+            t = m.run_tool("body", {"from": "2026-05-01"})["content"][0]["text"]
+        self.assertEqual(call.call_args.kwargs["query"], {"from": "2026-05-01"})
+        self.assertIn("Newest 2026-12-03: weight 84.6 kg, body fat 22", t)
+        self.assertIn("muscle 47", t)
+        self.assertIn("change +7.8", t)
+        with mock.patch.object(m, "call", return_value=[]):
+            self.assertIn("No weigh-ins", m.run_tool("body", {})["content"][0]["text"])
+        self.assertTrue(m.run_tool("body", {"to": "yesterday"})["isError"])
+
     def test_profile_needs_the_users_yes(self):
         r = m.run_tool("update_plan", {"height_cm": 180})
         self.assertIn("user_confirmed", r["content"][0]["text"])
