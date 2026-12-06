@@ -1,0 +1,1502 @@
+[
+ {
+  "food": "Croissant (average)",
+  "portions": [
+   {
+    "label": "1 mini apero croissant (Swiss, finger-sized)",
+    "grams": 20,
+    "source": "Coop Mini Schinkengipfeli 12 x 20 g (Open Food Facts 7624841036146)"
+   },
+   {
+    "label": "1 mini croissant",
+    "grams": 28.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 crescent roll",
+    "grams": 28.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small croissant",
+    "grams": 42.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium croissant",
+    "grams": 57.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large croissant",
+    "grams": 73.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Butter croissant, white",
+  "portions": [
+   {
+    "label": "1 mini croissant",
+    "grams": 28.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 crescent roll",
+    "grams": 28.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small croissant",
+    "grams": 42.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium croissant",
+    "grams": 57.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large croissant",
+    "grams": 73.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Butter croissant, wholemeal",
+  "portions": [
+   {
+    "label": "1 mini croissant",
+    "grams": 28.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 crescent roll",
+    "grams": 28.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small croissant",
+    "grams": 42.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium croissant",
+    "grams": 57.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large croissant",
+    "grams": 73.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Ham croissant",
+  "portions": [
+   {
+    "label": "1 mini apero croissant (Swiss, finger-sized)",
+    "grams": 20,
+    "source": "Coop Mini Schinkengipfeli 12 x 20 g (Open Food Facts 7624841036146)"
+   },
+   {
+    "label": "1 mini croissant",
+    "grams": 28.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 crescent roll",
+    "grams": 28.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small croissant",
+    "grams": 42.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium croissant",
+    "grams": 57.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large croissant",
+    "grams": 73.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Croissant filled with nuts, yeast dough",
+  "portions": [
+   {
+    "label": "1 croissant",
+    "grams": 57.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Croissant filled with nuts, puff pastry",
+  "portions": [
+   {
+    "label": "1 croissant",
+    "grams": 57.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Apple, fresh",
+  "portions": [
+   {
+    "label": "1 slice",
+    "grams": 25.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 single serving package",
+    "grams": 34.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 125.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small",
+    "grams": 165.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium",
+    "grams": 200.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large",
+    "grams": 242.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 extra large",
+    "grams": 295.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Banana, raw",
+  "portions": [
+   {
+    "label": "1 slice",
+    "grams": 6.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 banana",
+    "grams": 126.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 150.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup, mashed",
+    "grams": 225.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Peach, yellow, fresh",
+  "portions": [
+   {
+    "label": "1 slice/chunk",
+    "grams": 20.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 fruit",
+    "grams": 150.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 155.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Apricot, raw",
+  "portions": [
+   {
+    "label": "1 slice/chunk",
+    "grams": 10.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 apricot",
+    "grams": 35.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 155.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Mandarin, fresh",
+  "portions": [
+   {
+    "label": "1 section/slice",
+    "grams": 11.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 fruit",
+    "grams": 109.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 195.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Orange, fresh",
+  "portions": [
+   {
+    "label": "1 section/slice",
+    "grams": 15.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 fruit",
+    "grams": 154.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 180.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Plum, fresh",
+  "portions": [
+   {
+    "label": "1 fruit",
+    "grams": 75.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 155.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Carrot, raw",
+  "portions": [
+   {
+    "label": "1 piece/slice",
+    "grams": 5.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 baby carrot",
+    "grams": 10.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 strip/stick",
+    "grams": 10.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 regular carrot",
+    "grams": 60.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 single serving bag",
+    "grams": 80.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 120.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Cucumber, raw",
+  "portions": [
+   {
+    "label": "1 stick",
+    "grams": 10.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 piece/slice",
+    "grams": 10.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 miniature",
+    "grams": 65.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 120.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 regular",
+    "grams": 200.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Tomato, raw",
+  "portions": [
+   {
+    "label": "1 grape tomato",
+    "grams": 8.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cherry",
+    "grams": 17.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 slice",
+    "grams": 20.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 plum tomato",
+    "grams": 60.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 Italian tomato",
+    "grams": 60.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 whole",
+    "grams": 125.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 180.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Egg, raw",
+  "portions": [
+   {
+    "label": "1 egg",
+    "grams": 50.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 245.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Chicken egg, whole, hard boiled",
+  "portions": [
+   {
+    "label": "1 slice",
+    "grams": 5.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 egg",
+    "grams": 50.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 135.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Bread (average)",
+  "portions": [
+   {
+    "label": "1 slice, snack-size",
+    "grams": 10.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 slice, crust not eaten",
+    "grams": 13.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small or thin/very thin slice",
+    "grams": 24.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium or regular slice",
+    "grams": 28.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 40.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large or thick slice",
+    "grams": 43.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "White bread",
+  "portions": [
+   {
+    "label": "1 slice, snack-size",
+    "grams": 10.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 slice, crust not eaten",
+    "grams": 13.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small or thin/very thin slice",
+    "grams": 24.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium or regular slice",
+    "grams": 28.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 40.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large or thick slice",
+    "grams": 43.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Semi-white bread",
+  "portions": [
+   {
+    "label": "1 slice, snack-size",
+    "grams": 10.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 slice, crust not eaten",
+    "grams": 13.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small or thin/very thin slice",
+    "grams": 24.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium or regular slice",
+    "grams": 28.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 40.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large or thick slice",
+    "grams": 43.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Brown bread",
+  "portions": [
+   {
+    "label": "1 slice, snack-size",
+    "grams": 10.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 slice, crust not eaten",
+    "grams": 16.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small or thin/very thin slice",
+    "grams": 24.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium or regular slice",
+    "grams": 36.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large or thick slice",
+    "grams": 43.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Wholewheat bread",
+  "portions": [
+   {
+    "label": "1 slice, snack-size",
+    "grams": 10.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 slice, crust not eaten",
+    "grams": 16.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small or thin/very thin slice",
+    "grams": 24.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium or regular slice",
+    "grams": 36.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large or thick slice",
+    "grams": 43.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Farmers' bread",
+  "portions": [
+   {
+    "label": "1 slice, snack-size",
+    "grams": 10.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 slice, crust not eaten",
+    "grams": 15.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small or thin/very thin slice",
+    "grams": 25.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium or regular slice",
+    "grams": 32.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large or thick slice",
+    "grams": 43.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Bread for toasting, white, made with butter",
+  "portions": [
+   {
+    "label": "1 slice, snack-size",
+    "grams": 9.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 slice, crust not eaten",
+    "grams": 12.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small or thin/very thin slice",
+    "grams": 22.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium or regular slice",
+    "grams": 25.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large or thick slice",
+    "grams": 39.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 40.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Bread for toasting, wholemeal",
+  "portions": [
+   {
+    "label": "1 slice, snack-size",
+    "grams": 9.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 slice, crust not eaten",
+    "grams": 15.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small or thin/very thin slice",
+    "grams": 22.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium or regular slice",
+    "grams": 33.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large or thick slice",
+    "grams": 39.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Bread roll, white",
+  "portions": [
+   {
+    "label": "1 miniature/small roll",
+    "grams": 28.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium/regular/sandwich size roll",
+    "grams": 43.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large roll",
+    "grams": 52.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 extra large roll",
+    "grams": 68.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Bread roll (semi white)",
+  "portions": [
+   {
+    "label": "1 miniature/small roll",
+    "grams": 28.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium/regular/sandwich size roll",
+    "grams": 43.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large roll",
+    "grams": 52.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 extra large roll",
+    "grams": 68.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Bread roll from St. Gallen (semi white)",
+  "portions": [
+   {
+    "label": "1 miniature/small roll",
+    "grams": 25.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium/regular/sandwich size roll",
+    "grams": 56.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large (include Kaiser)",
+    "grams": 62.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Donut with chocolate glaze",
+  "portions": [
+   {
+    "label": "1 miniature",
+    "grams": 15.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 stick/twist",
+    "grams": 75.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 doughnut",
+    "grams": 75.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Chocolate cake/ ring cake/ -muffin",
+  "portions": [
+   {
+    "label": "1 bite size",
+    "grams": 10.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 miniature",
+    "grams": 25.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small",
+    "grams": 70.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium",
+    "grams": 130.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large",
+    "grams": 180.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Chocolate cookie",
+  "portions": [
+   {
+    "label": "1 mini or bite size cookie",
+    "grams": 5.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small cookie",
+    "grams": 20.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small bar",
+    "grams": 25.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium cookie",
+    "grams": 30.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 McDonald's cookie",
+    "grams": 33.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium bar",
+    "grams": 38.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 Subway cookie",
+    "grams": 45.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large cookie",
+    "grams": 45.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Hazelnut cookie",
+  "portions": [
+   {
+    "label": "1 miniature/bite size",
+    "grams": 5.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small",
+    "grams": 20.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium",
+    "grams": 30.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large",
+    "grams": 45.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Cracker, salty snacks",
+  "portions": [
+   {
+    "label": "1 miniature/bite size",
+    "grams": 1.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cracker",
+    "grams": 3.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup, NFS",
+    "grams": 50.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 sleeve",
+    "grams": 115.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Crispbread, wholemeal",
+  "portions": [
+   {
+    "label": "1 crispbread or cracker",
+    "grams": 10.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Milk chocolate",
+  "portions": [
+   {
+    "label": "1 piece",
+    "grams": 8.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 miniature/bite size",
+    "grams": 10.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 fun/snack size",
+    "grams": 15.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 pouch/regular size",
+    "grams": 45.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large/king size",
+    "grams": 90.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 160.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 sharing/movie theater size",
+    "grams": 180.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Chocolate, dark",
+  "portions": [
+   {
+    "label": "1 piece",
+    "grams": 8.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 miniature/bite size",
+    "grams": 10.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 fun/snack size",
+    "grams": 15.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 pouch/regular size",
+    "grams": 45.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large/king size",
+    "grams": 90.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 160.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 sharing/movie theater size",
+    "grams": 180.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Cereal bar, with chocolate coating",
+  "portions": [
+   {
+    "label": "1 fun size bar",
+    "grams": 18.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 bar",
+    "grams": 43.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Cereal bar, without cover and filling",
+  "portions": [
+   {
+    "label": "1 fun size bar",
+    "grams": 18.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 bar",
+    "grams": 43.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Lyoner sausage",
+  "portions": [
+   {
+    "label": "1 slice, NFS",
+    "grams": 28.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup, pieces",
+    "grams": 140.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Cooked sausages (average)",
+  "portions": [
+   {
+    "label": "1 cocktail or miniature link",
+    "grams": 10.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 slice",
+    "grams": 15.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 breakfast size link",
+    "grams": 20.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 piece",
+    "grams": 35.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 patty",
+    "grams": 35.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 bun-size or griller link",
+    "grams": 75.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup, NFS",
+    "grams": 138.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Cheeseburger",
+  "portions": [
+   {
+    "label": "1 cheeseburger",
+    "grams": 165.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Hot Dog in white bread with ketchup and mustard",
+  "portions": [
+   {
+    "label": "1 sandwich",
+    "grams": 102.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Kebab in pita bread",
+  "portions": [
+   {
+    "label": "1 sandwich, any size",
+    "grams": 200.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Fish fingers (sticks), breaded and pre deep fried",
+  "portions": [
+   {
+    "label": "1 nugget",
+    "grams": 20.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 stick",
+    "grams": 20.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Pizza Margherita, baked",
+  "portions": [
+   {
+    "label": "1 piece, small pizza",
+    "grams": 80.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 piece, medium pizza",
+    "grams": 86.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 piece, large pizza",
+    "grams": 119.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 piece, NFS",
+    "grams": 119.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 piece, extra-large pizza",
+    "grams": 128.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 personal size pizza (5-7\" diameter)",
+    "grams": 175.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small pizza (8-10\" diameter)",
+    "grams": 480.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium pizza (11-12\" diameter)",
+    "grams": 691.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "French pizza from Alsace, baked",
+  "portions": [
+   {
+    "label": "1 piece, small pizza",
+    "grams": 59.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 piece, medium pizza",
+    "grams": 63.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 piece, NFS",
+    "grams": 86.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 piece, large pizza",
+    "grams": 86.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 piece, extra-large pizza",
+    "grams": 98.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 personal size pizza (5-7\" diameter)",
+    "grams": 127.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small pizza (8-10\" diameter)",
+    "grams": 353.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium pizza (11-12\" diameter)",
+    "grams": 500.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Emmentaler cheese, at least 45% fidm",
+  "portions": [
+   {
+    "label": "1 cracker-size slice",
+    "grams": 9.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 slice",
+    "grams": 21.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup, shredded",
+    "grams": 108.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup, NFS",
+    "grams": 108.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup, diced",
+    "grams": 132.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup, melted",
+    "grams": 244.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Mozzarella",
+  "portions": [
+   {
+    "label": "1 cheese curd",
+    "grams": 4.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cracker-size slice",
+    "grams": 9.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 slice",
+    "grams": 21.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 stick",
+    "grams": 28.4,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup, shredded",
+    "grams": 113.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup, NFS",
+    "grams": 113.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup, diced",
+    "grams": 132.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup, melted",
+    "grams": 244.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Yogurt natural",
+  "portions": [
+   {
+    "label": "1 container, NFS",
+    "grams": 150.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 5.3 oz container",
+    "grams": 150.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 6 oz container",
+    "grams": 170.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 245.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Hazelnut",
+  "portions": [
+   {
+    "label": "1 nut",
+    "grams": 1.5,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 package",
+    "grams": 50.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 135.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Almond",
+  "portions": [
+   {
+    "label": "1 nut",
+    "grams": 1.2,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 package",
+    "grams": 50.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 141.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Walnut",
+  "portions": [
+   {
+    "label": "1 nut",
+    "grams": 2.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 package",
+    "grams": 50.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 120.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Cashew nut",
+  "portions": [
+   {
+    "label": "1 nut",
+    "grams": 1.5,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 package",
+    "grams": 50.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup",
+    "grams": 130.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Peanut",
+  "portions": [
+   {
+    "label": "1 peanut, NFS",
+    "grams": 1.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 peanut, without shell",
+    "grams": 1.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 package",
+    "grams": 50.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 cup, NFS",
+    "grams": 146.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Ice cream bar or stick, chocolate coated",
+  "portions": [
+   {
+    "label": "1 miniature",
+    "grams": 50.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 bar",
+    "grams": 75.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Waffle, fresh",
+  "portions": [
+   {
+    "label": "1 miniature/bite size waffle",
+    "grams": 10.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 small waffle",
+    "grams": 40.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 medium waffle",
+    "grams": 75.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 large waffle",
+    "grams": 125.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   },
+   {
+    "label": "1 thick / Belgian waffle",
+    "grams": 135.0,
+    "source": "USDA FNDDS 2021-2023 portion weights (public domain)"
+   }
+  ]
+ },
+ {
+  "food": "Cervelat (Swiss sausage)",
+  "portions": [
+   {
+    "label": "1 cervelat",
+    "grams": 100,
+    "source": "Coop Naturaplan Cervelas 2 x 100 g (Open Food Facts 7624841541176)"
+   }
+  ]
+ }
+]

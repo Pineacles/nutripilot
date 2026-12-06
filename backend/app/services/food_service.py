@@ -226,6 +226,29 @@ async def correct_food_by_barcode(
     return food
 
 
+async def with_portions(db: AsyncSession, results: list[dict], user_id: UUID) -> list[dict]:
+    """Adds the typical portions and this user's own servings to search results that have an id."""
+    from app.services.portion_service import portions_for
+
+    ids = [r["id"] for r in results if r.get("id")]
+    if not ids:
+        return results
+    typical = await portions_for(db, ids)
+    own = await db.execute(
+        select(FoodServing)
+        .where(FoodServing.user_id == user_id, FoodServing.food_id.in_(ids))
+        .order_by(FoodServing.grams, FoodServing.label)
+    )
+    mine: dict = {}
+    for sv in own.scalars().all():
+        mine.setdefault(sv.food_id, []).append({"id": sv.id, "label": sv.label, "grams": sv.grams})
+    for r in results:
+        if r.get("id"):
+            r["portions"] = [{"label": p.label, "grams": p.grams, "source": p.source} for p in typical.get(r["id"], [])]
+            r["servings"] = mine.get(r["id"], [])
+    return results
+
+
 async def user_servings(db: AsyncSession, user_id: UUID, food_id: UUID) -> list[FoodServing]:
     """Extra named servings this user added to a food, smallest first."""
     result = await db.execute(

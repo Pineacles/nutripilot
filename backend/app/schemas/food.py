@@ -128,6 +128,15 @@ class ServingResponse(BaseModel):
     model_config = {"from_attributes": True}
 
 
+class PortionResponse(BaseModel):
+    """A typical portion of a catalog food, with where its weight comes from."""
+    label: str
+    grams: float
+    source: str
+
+    model_config = {"from_attributes": True}
+
+
 class FoodResponse(BaseModel):
     id: UUID
     name: str
@@ -145,6 +154,8 @@ class FoodResponse(BaseModel):
     # Extra named servings the current user added to this food ("slice" = 30 g). Filled by food detail
     # and barcode lookup; None where they are not loaded (it does not mean "no servings").
     servings: list[ServingResponse] | None = None
+    # Typical portions of a catalog food ("1 small croissant" = 42 g), for everyone. Filled like servings.
+    portions: list[PortionResponse] | None = None
 
     model_config = {"from_attributes": True}
 
@@ -159,5 +170,8 @@ class FoodSearchResult(BaseModel):
     private: bool | None = None
     serving_size_g: float | None = None
     serving_label: str | None = None
+    # Typical portions (catalog foods) and the user's own named servings, smallest first.
+    portions: list[PortionResponse] = []
+    servings: list[ServingResponse] = []
 
     model_config = {"from_attributes": True}

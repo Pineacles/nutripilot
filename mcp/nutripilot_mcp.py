@@ -339,7 +339,26 @@ def tool_find_food(a):
             flags.append("private")
         lines.append(f"  {ident} {text(r['name'])}: {num(r.get('kcal'))} kcal, P {num(r.get('protein'), 1)} g{serving}"
                      f"{' (' + ', '.join(flags) + ')' if flags else ''}")
+        lines += portion_lines(r.get("portions"), r.get("servings"))
     return "\n".join(lines)
+
+
+def short_source(src) -> str:
+    """'USDA FNDDS ... (public domain)' -> 'USDA'; 'Coop Mini Schinkengipfeli ...' -> 'Coop pack'."""
+    s = text(src, 160)
+    return "USDA" if s.startswith("USDA") else (s.split(" ")[0] + " pack") if s else "?"
+
+
+def portion_lines(portions, servings, indent="    ") -> list:
+    """Typical portions of a catalog food and the user's own named servings, one line each."""
+    out = []
+    if portions:
+        shown = ", ".join(f"{text(p['label'], 60)} {num(p['grams'])} g ({short_source(p.get('source'))})" for p in portions[:8])
+        out.append(f"{indent}typical portions: {shown}")
+    if servings:
+        shown = ", ".join(f"{text(sv['label'], 40)} {num(sv['grams'])} g [serving {sv['id']}]" for sv in servings[:8])
+        out.append(f"{indent}their own portions: {shown}")
+    return out
 
 
 def food_detail(food_id: str) -> str:
@@ -349,6 +368,7 @@ def food_detail(food_id: str) -> str:
              "Per 100 g: " + ", ".join(f"{k} {num(n.get(k), 1)}" for k in NUTRIENTS if n.get(k) is not None)]
     if f.get("serving_size_g"):
         lines.append(f"Serving: {num(f['serving_size_g'])} g {text(f.get('serving_label'), 30)}")
+    lines += portion_lines(f.get("portions"), f.get("servings"), indent="")
     if f.get("source") == "dish":
         d = call("GET", f"/api/agent/dishes/{food_id}")
         lines.append("Parts:")
@@ -378,6 +398,8 @@ def tool_log_meal(a):
                 body["quantity_g"] = number(it["grams"], "grams (a plausible portion)", 1, 3000)
             elif it.get("servings") is not None:
                 body["servings"] = number(it["servings"], "servings", 0.05, 20)
+                if it.get("serving_id"):
+                    body["serving_id"] = need_uuid(it["serving_id"], "serving_id")
             else:
                 raise ToolError("Each item needs grams or servings.")
             if it.get("barcode") and not it.get("food_id"):
@@ -452,6 +474,23 @@ def tool_create_food(a):
     audit("create_food", id=f["id"], name=name, basis=basis, per_100g=nutrients)
     return (f"Created private food [{f['id']}] {name} ({'AI estimate' if basis == 'estimate' else 'from label'}), "
             f"{num(nutrients['kcal'])} kcal per 100 g. The user can correct it in NutriPilot.")
+
+
+def tool_add_portion(a):
+    food_id = need_uuid(a.get("food_id"), "food_id")
+    label = text(a.get("label"), 40).strip()
+    if len(label) < 2:
+        raise ToolError("label is required, e.g. 'mini croissant from mom' or 'my bowl'.")
+    grams = number(a.get("grams"), "grams of one portion", 1, 3000)
+    try:
+        sv = call("POST", f"/api/foods/{food_id}/servings", {"label": label, "grams": grams})
+    except ToolError as e:
+        if "SERVING_EXISTS" in str(e):
+            raise ToolError(f"They already have a portion named '{label}' for this food; find_food shows it with its id.") from None
+        raise
+    audit("add_portion", food_id=food_id, label=label, grams=grams, id=sv["id"])
+    return (f"Saved their own portion [serving {sv['id']}] {text(sv['label'], 40)} = {num(sv['grams'])} g. "
+            f"Log it with log_meal items {{food_id, servings, serving_id}}.")
 
 
 def tool_create_dish(a):
@@ -666,6 +705,7 @@ ITEM = {
         "barcode": {"type": "string", "description": "Only for search results without an id (Open Food Facts)."},
         "grams": {"type": "number", "description": "Eaten amount in grams (ml for drinks)."},
         "servings": {"type": "number", "description": "Instead of grams: number of the food's servings (a dish: 1 = one portion)."},
+        "serving_id": {"type": "string", "description": "With servings: one of the user's own portions from find_food ([serving ...]), so 5 of it is servings 5."},
     },
 }
 
@@ -715,7 +755,8 @@ TOOLS = [
     {
         "name": "find_food",
         "description": "Search the food database (Swiss food database, the user's own foods and dishes, Open Food Facts) by name and "
-                       "get ids with kcal and protein per 100 g and serving sizes. Search in English with generic words "
+                       "get ids with kcal and protein per 100 g, serving sizes, typical portion weights with their source (USDA, a Swiss "
+                       "pack) and the user's own saved portions. Search in English with generic words "
                        "('rice cooked', 'chicken breast', 'olive oil'); brand products may have German names. Matching is "
                        "fuzzy, so check that a result really is the food before using it, and search again with other words "
                        "if not. With food_id instead of query: full nutrients per 100 g, and for a dish its parts. Food names "
@@ -731,7 +772,9 @@ TOOLS = [
         "description": "Log what the user ate as one meal: every item is a food_id (from find_food) with grams or servings. All or "
                        "nothing: if one item fails, nothing is logged. Pass a fresh request_id (any short unique string) per "
                        "meal; repeating a call with the same request_id never logs twice. Returns the entries and an undo token. "
-                       "For a photo: identify the parts, estimate grams, match each to a database food, then log.",
+                       "Pieces: use their own portion (servings + serving_id) first, else a typical portion's grams times the count "
+                       "(5 mini croissants of 20 g = grams 100). For a photo: identify the parts, estimate grams, match each to a "
+                       "database food, then log.",
         "inputSchema": {"type": "object", "required": ["meal", "items", "request_id"], "properties": {
             "meal": {"type": "string", "enum": MEALS}, "date": DATE,
             "items": {"type": "array", "items": ITEM, "minItems": 1, "maxItems": 20},
@@ -768,6 +811,16 @@ TOOLS = [
             "portion_g": {"type": "number"}}},
         "annotations": {"title": "Save a dish", "readOnlyHint": False, "destructiveHint": False, "idempotentHint": False, "openWorldHint": False},
         "fn": tool_create_dish,
+    },
+    {
+        "name": "add_portion",
+        "description": "Remember one of the user's own portions of a food (e.g. 'mini croissant from mom' = 22 g, 'my cereal bowl' "
+                       "= 60 g) when they tell you its real weight or it differs from the typical ones. Private to them; find_food "
+                       "shows it from then on under their own portions, and log_meal logs it with servings and serving_id.",
+        "inputSchema": {"type": "object", "required": ["food_id", "label", "grams"], "properties": {
+            "food_id": {"type": "string"}, "label": {"type": "string"}, "grams": {"type": "number"}}},
+        "annotations": {"title": "Save their own portion", "readOnlyHint": False, "destructiveHint": False, "idempotentHint": False, "openWorldHint": False},
+        "fn": tool_add_portion,
     },
     {
         "name": "edit_entry",

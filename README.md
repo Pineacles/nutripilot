@@ -19,7 +19,9 @@ and an MCP server so an assistant can keep the diary from plain language.
   Unknown barcodes fall back to Open Food Facts (Swiss products first) and USDA FoodData Central.
 - **Foods.** A Swiss food composition database seeds the shared catalog. Users can add foods and
   dishes (a dish is a list of component foods, nutrients computed from them), correct a food's
-  nutrients, and keep foods private. Foods created by an agent are marked as estimates.
+  nutrients, and keep foods private. Foods created by an agent are marked as estimates. About 60
+  common catalog foods carry typical portion weights ("1 small croissant" = 42 g) with their source,
+  mostly the public-domain USDA FNDDS portion table (`backend/scripts/build_portions.py`).
 - **Tracking.** Calories, macros, fiber, sugar, salt, 10 micronutrients, water, caffeine, alcohol,
   supplements (with the micronutrients they contribute) and body composition (weight, body fat,
   muscle). Any nutrient except calories can be hidden in Settings.
@@ -103,6 +105,7 @@ undoable for 24 hours. See [mcp/README.md](mcp/README.md).
 cp .env.example .env      # set POSTGRES_PASSWORD and JWT_SECRET
 docker compose up -d --build
 docker compose exec api python -m seed_demo    # optional: demo user with 90 days of data
+docker compose exec api python -m scripts.seed_portions   # typical portions, after the catalog is seeded
 ```
 
 Dashboard on http://localhost:3099, API on http://localhost:8099 (`/docs` in dev). Tests:

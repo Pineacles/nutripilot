@@ -15,10 +15,11 @@ with the user's API key (NutriPilot settings, "API key").
 | `progress` | Trend weight, weekly pace, average intake, estimated burn, safe floor, profile |
 | `body` | Weight, body fat and muscle for any period: newest, change, lowest, highest, single days |
 | `review` | The weekly check-in: days logged, averages against targets, weekday vs weekend, trend and pace, factual flags |
-| `find_food` | Search foods, or the full nutrients of one food or dish |
+| `find_food` | Search foods, or the full nutrients of one food or dish; shows typical portion weights with their source and the user's own portions |
 | `log_meal` | Log one meal of several items, all or nothing; a repeated `request_id` never logs twice |
 | `create_food` | A new private food, marked as an estimate or as read from packaging |
 | `create_dish` | A private dish built from database foods; NutriPilot computes its nutrients |
+| `add_portion` | Save one of the user's own portions of a food ("mini croissant from mom" = 22 g); log it with `servings` and `serving_id` |
 | `edit_entry`, `delete_entry`, `undo` | Change or remove entries; every change can be undone for 24 hours |
 | `log_weight` | A weigh-in the user tells the assistant |
 | `update_plan` | Body profile and targets |

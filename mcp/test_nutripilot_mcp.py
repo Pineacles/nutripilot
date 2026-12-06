@@ -130,6 +130,46 @@ class Logging(unittest.TestCase):
         self.assertTrue(r["isError"])
         self.assertEqual(deleted, ["/api/agent/log/food/log-1"])
 
+    def test_find_food_shows_typical_and_own_portions(self):
+        food = "3f2b9c1e-0000-4000-8000-000000000001"
+
+        def call(method, path, body=None, query=None):
+            return [{"id": food, "name": "Croissant (average)", "kcal": 398, "protein": 8.2,
+                     "portions": [{"label": "1 mini apero croissant (Swiss, finger-sized)", "grams": 20,
+                                   "source": "Coop Mini Schinkengipfeli 12 x 20 g"},
+                                  {"label": "1 small croissant", "grams": 42, "source": "USDA FNDDS 2021-2023"}],
+                     "servings": [{"id": "sv-1", "label": "mini from mom", "grams": 22}]}]
+
+        with mock.patch.object(m, "call", call):
+            out = m.run_tool("find_food", {"query": "croissant"})["content"][0]["text"]
+        self.assertIn("typical portions: 1 mini apero croissant (Swiss, finger-sized) 20 g (Coop pack), 1 small croissant 42 g (USDA)", out)
+        self.assertIn("their own portions: mini from mom 22 g [serving sv-1]", out)
+
+    def test_a_meal_can_use_their_own_portion(self):
+        food, serving = "3f2b9c1e-0000-4000-8000-000000000001", "3f2b9c1e-0000-4000-8000-0000000000aa"
+        sent = []
+
+        def call(method, path, body=None, query=None):
+            sent.append(body)
+            return {"id": "log-1", "food_name": "Croissant", "quantity_g": 110, "kcal": 438, "protein": 9, "carbs": 50, "fat": 22}
+
+        with mock.patch.object(m, "call", call):
+            m.run_tool("log_meal", {"meal": "snack", "request_id": "p", "items": [{"food_id": food, "servings": 5, "serving_id": serving}]})
+        self.assertEqual((sent[0]["servings"], sent[0]["serving_id"]), (5, serving))
+
+    def test_add_portion_saves_their_portion(self):
+        food = "3f2b9c1e-0000-4000-8000-000000000001"
+        sent = []
+
+        def call(method, path, body=None, query=None):
+            sent.append((method, path, body))
+            return {"id": "sv-9", "label": body["label"], "grams": body["grams"]}
+
+        with mock.patch.object(m, "call", call):
+            out = m.run_tool("add_portion", {"food_id": food, "label": "mini from mom", "grams": 22})["content"][0]["text"]
+        self.assertEqual(sent, [("POST", f"/api/foods/{food}/servings", {"label": "mini from mom", "grams": 22})])
+        self.assertIn("[serving sv-9]", out)
+
     def test_implausible_grams_are_refused(self):
         r = m.run_tool("log_meal", {"meal": "snack", "request_id": "c",
                                     "items": [{"food_id": "3f2b9c1e-0000-4000-8000-000000000001", "grams": 9000}]})

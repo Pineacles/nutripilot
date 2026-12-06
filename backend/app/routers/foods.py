@@ -20,15 +20,16 @@ from app.schemas.food import (
     FoodSearchResult,
     FoodUpdate,
     NutrientData,
+    PortionResponse,
     ServingCreate,
     ServingResponse,
 )
-from app.services import barcode_service, dish_service, food_service
+from app.services import barcode_service, dish_service, food_service, portion_service
 
 router = APIRouter(prefix="/api/foods", tags=["foods"])
 
 
-def _food_to_response(food, user: User, servings: list | None = None) -> FoodResponse:
+def _food_to_response(food, user: User, servings: list | None = None, portions: list | None = None) -> FoodResponse:
     nutrients = None
     if food.nutrients:
         nutrients = NutrientData.model_validate(food.nutrients, from_attributes=True)
@@ -45,6 +46,7 @@ def _food_to_response(food, user: User, servings: list | None = None) -> FoodRes
         is_mine=is_mine,
         editable=is_mine,
         servings=None if servings is None else [ServingResponse.model_validate(sv) for sv in servings],
+        portions=None if portions is None else [PortionResponse.model_validate(p) for p in portions],
     )
 
 
@@ -56,7 +58,8 @@ def _food_to_response(food, user: User, servings: list | None = None) -> FoodRes
         "Search the food database by name. Returns up to `limit` results (default 10, max 50).\n\n"
         "For queries ≥ 2 characters, automatically falls back to OpenFoodFacts if local results are sparse.\n\n"
         "**Use this before logging** to find the food_id, or to check if a food exists before creating it.\n\n"
-        "Returns: id, name, barcode, kcal, protein, source, private, serving_size_g, serving_label. "
+        "Returns: id, name, barcode, kcal, protein, source, private, serving_size_g, serving_label, typical "
+        "`portions` (catalog foods, with their source) and your own named `servings`, smallest first. "
         "Your own private foods and dishes are included; other users' private foods never are."
     ),
 )
@@ -70,7 +73,7 @@ async def search_foods(
         results = await food_service.search_foods_with_fallback(db, q, user.id, limit)
     else:
         results = await food_service.search_foods(db, q, user.id, limit)
-    return results
+    return await food_service.with_portions(db, results, user.id)
 
 
 @router.get(
@@ -99,7 +102,8 @@ async def get_by_barcode(
                 "reason": barcode_service.barcode_problem(code.strip()),
             },
         )
-    return _food_to_response(food, user, await food_service.user_servings(db, user.id, food.id))
+    return _food_to_response(food, user, await food_service.user_servings(db, user.id, food.id),
+                             (await portion_service.portions_for(db, [food.id])).get(food.id, []))
 
 
 @router.get(
@@ -108,7 +112,7 @@ async def get_by_barcode(
     summary="Get a food by id",
     description=(
         "Full food details: per-100 g `nutrients`, `source`, `private`, serving size and label, and your own "
-        "named `servings`. Declared after `/search` and `/barcode/{code}`, which keep their meaning.\n\n"
+        "named `servings`, and typical `portions` (catalog foods, with their source). Declared after `/search` and `/barcode/{code}`, which keep their meaning.\n\n"
         "**Errors:** `404 FOOD_NOT_FOUND` if the id doesn't exist or is another user's private food."
     ),
 )
@@ -120,7 +124,8 @@ async def get_food(
     food = await food_service.get_food_by_id(db, food_id, user.id)
     if food is None:
         raise HTTPException(status_code=404, detail={"code": "FOOD_NOT_FOUND"})
-    return _food_to_response(food, user, await food_service.user_servings(db, user.id, food.id))
+    return _food_to_response(food, user, await food_service.user_servings(db, user.id, food.id),
+                             (await portion_service.portions_for(db, [food.id])).get(food.id, []))
 
 
 @router.post(
